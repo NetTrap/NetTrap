@@ -1,16 +1,21 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**NetTrap/NetTrap** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header)
 
-Here are some ideas to get you started:
+# Hai, saya NAMA KAMU 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=450&lines=Web+Developer;Suka+bikin+hal+kecil+yang+jalan;Lagi+belajar+REACT)](https://git.io/typing-svg)
+
+![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer)
+
+</div>
+
+### Tentang saya
+- 🔭 Lagi ngerjain: NAMA PROYEK
+- 🌱 Lagi belajar: TEKNOLOGI
+- 📫 Kontak: [LinkedIn](LINK) · [Email](mailto:EMAIL)
+
+### Tech stack
+![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white)
