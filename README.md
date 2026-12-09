@@ -1,21 +1,23 @@
-<div align="center">
+<p align="center">
+  <br>
+  <samp>
+    Halo! Saya <b><a href="https://LINK-PORTFOLIO-KAMU">Muzaqi</a></b>.
+    <br>Web Developer / Mahasiswa dari Jombang, Indonesia.<br>
+  </samp>
+  <br><br>
+  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/assets/intro.gif" width="200">
+</p>
 
-![header](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=header)
-
-# Hai, saya NAMA KAMU 👋
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=450&lines=Web+Developer;Suka+bikin+hal+kecil+yang+jalan;Lagi+belajar+REACT)](https://git.io/typing-svg)
-
-![footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=80&section=footer)
-
-</div>
-
-### Tentang saya
-- 🔭 Lagi ngerjain: NAMA PROYEK
-- 🌱 Lagi belajar: TEKNOLOGI
-- 📫 Kontak: [LinkedIn](LINK) · [Email](mailto:EMAIL)
-
-### Tech stack
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-20232A?logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?logo=nodedotjs&logoColor=white)
+<details align="center">
+<summary><b><samp>Klik di sini</samp></b></summary>
+<samp>
+  <h2>Y O U &nbsp; F O U N D &nbsp; M E !</h2>
+  <img src="https://raw.githubusercontent.com/USERNAME/USERNAME/main/assets/secret.gif" width="200">
+  <p>Lagi ngerjain: <a href="https://github.com/USERNAME/NAMA-REPO">NAMA PROYEK</a></p>
+  <p>
+    <a href="LINK_LINKEDIN"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?logo=linkedin&logoColor=white"></a>
+    <a href="LINK_INSTAGRAM"><img src="https://img.shields.io/badge/-Instagram-E4405F?logo=instagram&logoColor=white"></a>
+    <a href="mailto:EMAIL"><img src="https://img.shields.io/badge/-Email-EA4335?logo=gmail&logoColor=white"></a>
+  </p>
+</samp>
+</details>
